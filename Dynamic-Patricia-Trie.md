@@ -186,12 +186,12 @@ NLT 的点查与 LB 性能比 Patricia 更接近，是因为在 NLT 中，内存
 ### 内存占用
 对于 Patricia Trie，在大部分情况下，随机插入比顺序插入要占用更多内存，极端情况下，内存占用会多出 20%。即便如此，内存占用仍比 RbTree 低很多：
 
-![patricia-wikipedia-memory](https://cdn.rawgit.com/wiki/Terark/terarkdb/images/patricia/wikipedia-memory.svg)
+![patricia-wikipedia-memory](images/patricia/wikipedia-memory.svg)
 
 ### 性能对比：数据已排序
-![patricia-wikipedia-sorted](https://cdn.rawgit.com/wiki/Terark/terarkdb/images/patricia/wikipedia-sorted-2.svg)
+![patricia-wikipedia-sorted](images/patricia/wikipedia-sorted-2.svg)
 
 ### 性能对比：数据随机打乱
-![patricia-wikipedia-rand](https://cdn.rawgit.com/wiki/Terark/terarkdb/images/patricia/wikipedia-rand-2.svg)
+![patricia-wikipedia-rand](images/patricia/wikipedia-rand-2.svg)
 
 这个性能意味着：把这个 Patricia Trie 用在 RocksDB 的 MemTable 上，性能会比 RocksDB 自身的 `vector MemTable` 更高！要知道，`vector MemTable` 为了写性能而牺牲了读性能，读(搜索)是 O(n) 的，这相当于放弃了读(搜索)功能！
