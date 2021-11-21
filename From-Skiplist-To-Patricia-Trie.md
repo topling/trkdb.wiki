@@ -1,4 +1,4 @@
-# 此文档写得较早，当时 Patricia MemTable 还没有 并发写 的能力
+# 此文档写得较早，当时 Patricia Trie 还没有 并发写 的能力
 
 <hr/>
 <hr/>
