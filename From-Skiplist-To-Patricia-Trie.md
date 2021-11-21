@@ -1,3 +1,9 @@
+# 此文档写得较早，当时 Patricia MemTable 还没有 并发写 的能力
+
+<hr/>
+<hr/>
+<hr/>
+
 # RocksDB MemTable: 从 SkipList 到 Patricia Trie
 
 众所周知，RocksDB 在执行写入时，将数据以 Append 方式写入 WAL(Write-Ahead-Log) 以及 MemTable，且不允许 MemTable 插入失败（这给我们造成了很大的麻烦，详见正文）。
