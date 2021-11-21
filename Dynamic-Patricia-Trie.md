@@ -1,3 +1,5 @@
+# 最近的修改只是修正了图片的引用（使用相对地址）
+<hr/>
 # Dynamic Patricia Trie
 一提到 Trie，很多人可能会想到 Double Array Trie，但是，在这里，必须断了 Double Array Trie 这个念头。
 
