@@ -1,3 +1,5 @@
+This wiki is outdated and is just for archive.
+
 [[中文 Chinese|首页]]
 
 # TerarkDB Documentation
