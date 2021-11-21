@@ -1,4 +1,4 @@
-This wiki is outdated and is just for archive.
+# This wiki is outdated and is just for archive.
 
 [[中文 Chinese|首页]]
 
