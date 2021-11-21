@@ -1,4 +1,7 @@
 # This wiki is outdated and is just for archive.
+<hr/>
+<hr/>
+<hr/>
 
 [[中文 Chinese|首页]]
 
